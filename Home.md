@@ -1,0 +1,1 @@
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fes.dreamstime.com%2Fillustration%2Fjavascript.html&psig=AOvVaw2ZJcQdcvgmkKTQOJN0hTTg&ust=1728936337909000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMCjyveTjIkDFQAAAAAdAAAAABAE)Welcome to the Una-Pagina-Web-Company wiki!
